@@ -2,7 +2,7 @@
 Name | Student # | NetID | Role
 :---: | :---: | :---: | :---:
 Erin Gallagher | 10054506 | 11ecg5 | Manager
-Mac Stewart | --- | --- | Lead Programmer
+Mac Stewart | 10043669 | 11ms99 | Lead Programmer
 Bryce Marshall | 10113902 | 13bom | Designer
 Shannon Klett | 10065230 | 12sak2 | Analyst
 
