@@ -19,6 +19,28 @@ Comment on the experience and the provided instructions. Include the screen capt
 ### User Description
 Since dice are used in a wide variety of games, our target user group will range from casual to moderate board gamers. This group falls predominantly in the range of 15-35 year olds who are moderately tech-literate (enough to download an app) and enjoy social gaming. These people may have routine game nights with friends or a club, or simply play board games on occasion (every month or two). The casual gamers may only be familiar with the board game standards such as Snakes and Ladders, Parcheesi, and Yahtzee. The heavier gamers branch out into less popular or more complex games including Settlers of Catan and Risk. These users may use the app when they have lost their dice, don't have enough, don't have the right kind of dice, don't have space to roll, or don't want the loud noise.
 ### System Concept Statement
-### User Personas
+### User Personas (draft; not complete)
+##Trevor
+23 year old Graduate student
+Mechanical Engineering
+Tuesday night D&D night with the boys
+Has a clingy girlfriend he's been dating for 8 months
+Nerdy
+Shy
+Enjoys Reddit
+Keeps an ear to the ground in the tech scene
+
+##Cheryl
+35 year old women
+2 children, 8 year old Sophie and 3 year old Ben
+Happily married for 10 years
+Likes hosting couples nights
+Realtor: very professional
+strives to achieve a good work life balance
+tests out fad diets; uses phone apps to do so
+Tech savvy (in a  mom way)
+Tries to be a "Hip" mom
+drives a Prius
+Enjoys a glass of wine with dinner
 ### Scenarios
 ### Pre-prototype
