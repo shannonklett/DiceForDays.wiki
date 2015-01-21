@@ -21,26 +21,26 @@ Since dice are used in a wide variety of games, our target user group will range
 ### System Concept Statement
 ### User Personas (draft; not complete)
 ####Trevor
-23 year old Graduate student
-Mechanical Engineering
-Tuesday night D&D night with the boys
-Has a clingy girlfriend he's been dating for 8 months
-Nerdy
-Shy
-Enjoys Reddit
-Keeps an ear to the ground in the tech scene
+23 year old Graduate student  
+Mechanical Engineering  
+Tuesday night D&D night with the boys  
+Has a clingy girlfriend he's been dating for 8 months  
+Nerdy  
+Shy  
+Enjoys Reddit  
+Keeps an ear to the ground in the tech scene  
 
 ####Cheryl
 35 year old women  
 2 children, 8 year old Sophie and 3 year old Ben  
 Happily married for 10 years  
 Likes hosting couples nights  
-Realtor: very professional  
-strives to achieve a good work life balance
-tests out fad diets; uses phone apps to do so
-Tech savvy (in a  mom way)
-Tries to be a "Hip" mom
-drives a Prius
-Enjoys a glass of wine with dinner
+Realtor: very professional    
+strives to achieve a good work life balance  
+tests out fad diets; uses phone apps to do so  
+Tech savvy (in a  mom way)  
+Tries to be a "Hip" mom  
+drives a Prius  
+Enjoys a glass of wine with dinner  
 ### Scenarios
 ### Pre-prototype
