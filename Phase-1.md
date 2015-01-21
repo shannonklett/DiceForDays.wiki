@@ -16,6 +16,29 @@ Comment on the experience and the provided instructions. Include the screen capt
 
 ## Design Initiatives
 ### Brainstorming
+#####Initial app ideas:select idea in bold
+**Game piece app, spinner, cards, dice, word generator**    
+Agenda App  
+Restaurant Graphic reservation system
+
+#####Pruning the app idea  
+Dice Category
+* add many dice  
+* shake tor roll  
+* Versus functionality
+* customized dice functionality  
+
+Spinner Category  
+* twister spinner  
+* customized spinner
+
+Card Category  
+* Poker rules
+* card selected  
+
+
+
+
 
 #####Alternative:
 King's Cup Card Game
