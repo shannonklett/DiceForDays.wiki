@@ -31,11 +31,11 @@ Enjoys Reddit
 Keeps an ear to the ground in the tech scene
 
 ####Cheryl
-35 year old women
-2 children, 8 year old Sophie and 3 year old Ben
-Happily married for 10 years
-Likes hosting couples nights
-Realtor: very professional
+35 year old women  
+2 children, 8 year old Sophie and 3 year old Ben  
+Happily married for 10 years  
+Likes hosting couples nights  
+Realtor: very professional  
 strives to achieve a good work life balance
 tests out fad diets; uses phone apps to do so
 Tech savvy (in a  mom way)
