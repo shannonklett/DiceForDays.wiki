@@ -24,8 +24,6 @@ Restaurant Graphic reservation system
 #####Pruning the app idea  
 Dice Category
 * add many dice  
-* shake tor roll  
-* Versus functionality
 * customized dice functionality  
 
 Spinner Category  
@@ -36,7 +34,14 @@ Card Category
 * Poker rules
 * card selected  
 
+#####final app  
+Dice Game  
+* add many dice  
+* shake to roll  
+* Versus functionality
+* customized dice functionality  
 
+For casual to moderate gamers  
 
 
 
