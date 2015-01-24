@@ -1,11 +1,3 @@
-### Group Identification
-Name | Student # | NetID | Role
-:---: | :---: | :---: | :---:
-Erin Gallagher | 10054506 | 11ecg5 | Manager
-Mac Stewart | 10043669 | 11ms99 | Lead Programmer
-Bryce Marshall | 10113902 | 13bom | Designer
-Shannon Klett | 10065230 | 12sak2 | Analyst
-
 ### Market Appraisal
 There exists a wide array of apps on the Google play store; there really is an app for everything! In fact, there are about 1.3 million apps, more than the Apple App Store, (source: http://www.statista.com/statistics/276623/number-of-apps-available-in-leading-app-stores/) split into 17 categories plus another 15 under 'Games'. Current trends appear to be social apps, such as meeting people or viewing/sharing content with a community, and self improvement apps, such as fitness and health tracking or organization.
 
